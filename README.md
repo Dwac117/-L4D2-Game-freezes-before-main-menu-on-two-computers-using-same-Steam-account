@@ -1,0 +1,1 @@
+On 12/22/2026 I started L4D2 as I have for 13 years or so and it stopped at the loading screen. I brought out my backup machine and fired up. Steam said it needed a download. After the download this machine had the same problem as the first. Spent three hours with CoPilot trying to fix it, but no joy.
